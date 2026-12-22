@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>ENROLLMENT</h2>
+        <p class="subtitle">Management System</p>
+
+        <a href="#dashboard" class="active">Dashboard</a>
+        <a href="#registration">Student Registration</a>
+        <a href="#students">Student List</a>
+        <a href="#enrollment">Enrollment Status</a>
+
+        <div class="sidebar-bottom">
+            <a href="#dashboard">Logout</a>
+        </div>
+    </div>
+
+    <main class="main">
+
+        <!-- HEADER -->
+        <header>
+            <div>
+                <h2>Student Enrollment System</h2>
+                <p>Welcome back, Administrator!</p>
+            </div>
+
+            <div class="admin">
+                <span>Admin</span>
+                <div class="avatar">A</div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <h1>Dashboard</h1>
+            <p class="description">Overview of student enrollment records.</p>
+
+            <div class="cards">
+                <div class="card">
+                    <p>Total Students</p>
+                    <h2>150</h2>
+                    <span>Registered Students</span>
+                </div>
+
+                <div class="card">
+                    <p>Enrolled Students</p>
+                    <h2>100</h2>
+                    <span>Successfully Enrolled</span>
+                </div>
+
+                <div class="card">
+                    <p>Pending Students</p>
+                    <h2>35</h2>
+                    <span>Waiting for Approval</span>
+                </div>
+
+                <div class="card">
+                    <p>Rejected</p>
+                    <h2>15</h2>
+                    <span>Not Approved</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- REGISTRATION -->
+        <section id="registration">
+            <div class="section-title">
+                <h2>Student Registration</h2>
+                <p>Enter student information below.</p>
+            </div>
+
+            <div class="form-container">
+                <form>
+                    <div class="form-grid">
+
+                        <div class="input-group">
+                            <label>Student ID</label>
+                            <input type="text" placeholder="Enter Student ID">
+                        </div>
+
+                        <div class="input-group">
+                            <label>First Name</label>
+                            <input type="text" placeholder="Enter First Name">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Last Name</label>
+                            <input type="text" placeholder="Enter Last Name">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Gender</label>
+                            <select>
+                                <option>Select Gender</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Enter Email">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Contact Number</label>
+                            <input type="text" placeholder="Enter Contact Number">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Course</label>
+                            <select>
+                                <option>Select Course</option>
+                                <option>BS Information Technology</option>
+                                <option>BS Computer Science</option>
+                                <option>BS Information Systems</option>
+                                <option>BS Business Administration</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Year Level</label>
+                            <select>
+                                <option>Select Year Level</option>
+                                <option>1st Year</option>
+                                <option>2nd Year</option>
+                                <option>3rd Year</option>
+                                <option>4th Year</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>School Year</label>
+                            <input type="text" placeholder="2026-2027">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Enrollment Status</label>
+                            <select>
+                                <option>Pending</option>
+                                <option>Enrolled</option>
+                                <option>Rejected</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="reset" class="btn-reset">Clear</button>
+                        <button type="button" class="btn-submit">Register Student</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- STUDENT LIST -->
+        <section id="students">
+            <div class="section-title">
+                <h2>Student List</h2>
+                <p>View registered student information.</p>
+            </div>
+
+            <div class="table-container">
+                <input type="search" class="search"
+                    placeholder="Search student...">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Year</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>2026-001</td>
+                            <td>Juan Dela Cruz</td>
+                            <td>BSIT</td>
+                            <td>1st Year</td>
+                            <td><span class="enrolled">Enrolled</span></td>
+                            <td><button class="view">View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>2026-002</td>
+                            <td>Maria Santos</td>
+                            <td>BSCS</td>
+                            <td>2nd Year</td>
+                            <td><span class="pending">Pending</span></td>
+                            <td><button class="view">View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>2026-003</td>
+                            <td>Pedro Garcia</td>
+                            <td>BSIT</td>
+                            <td>3rd Year</td>
+                            <td><span class="rejected">Rejected</span></td>
+                            <td><button class="view">View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>2026-004</td>
+                            <td>Anna Reyes</td>
+                            <td>BSIS</td>
+                            <td>1st Year</td>
+                            <td><span class="enrolled">Enrolled</span></td>
+                            <td><button class="view">View</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ENROLLMENT STATUS -->
+        <section id="enrollment">
+            <div class="section-title">
+                <h2>Enrollment Status</h2>
+                <p>Summary of student applications.</p>
+            </div>
+
+            <div class="status-container">
+                <div class="status-box">
+                    <h3>100</h3>
+                    <p>Enrolled</p>
+                </div>
+
+                <div class="status-box">
+                    <h3>35</h3>
+                    <p>Pending</p>
+                </div>
+
+                <div class="status-box">
+                    <h3>15</h3>
+                    <p>Rejected</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Student Enrollment System | All Rights Reserved</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
